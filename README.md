@@ -14,10 +14,6 @@ M²-PDR integrates multi-omics profiles and drug molecular representations to ca
 - A Dual-Critic network that separately estimates efficacy and safety values to facilitate multi-objective optimization.
 - Experimental evaluation on multiple datasets demonstrating improved recommendation accuracy and reduced predicted toxicity risk.
 
-## Framework
-
-The overall architecture of M²-PDR is illustrated below.
-
 
 ## Datasets
 
